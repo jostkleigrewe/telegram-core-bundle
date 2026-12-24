@@ -5,7 +5,7 @@ namespace Jostkleigrewe\examples\Controller\Api;
 //use App\Dto\Tests\TestMappingDto;
 use Jostkleigrewe\TelegramCoreBundle\Service\TelegramWebhookService;
 use Symfony\Component\HttpFoundation\JsonResponse;
-use Symfony\Component\Routing\Annotation\Route;
+use Symfony\Component\Routing\Attribute\Route;
 
 //use OpenApi\Attributes as OA;
 

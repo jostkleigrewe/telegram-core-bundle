@@ -33,7 +33,7 @@ class DebugChatCommandsCommand extends Command
     /**
      * configure
      */
-    protected function configure()
+    protected function configure(): void
     {
         $this
             ->setDescription('Show all chat-commands that are registered')

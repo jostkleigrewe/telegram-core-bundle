@@ -4,6 +4,7 @@ namespace Jostkleigrewe\TelegramCoreBundle\Service;
 
 use Jostkleigrewe\TelegramCoreBundle\Dto\Core\Message;
 use Jostkleigrewe\TelegramCoreBundle\Dto\Requests\RequestInterface;
+use Symfony\Component\DependencyInjection\Attribute\Target;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 use Symfony\Contracts\HttpClient\Exception\TransportExceptionInterface;
 use Symfony\Contracts\HttpClient\ResponseInterface;
@@ -11,6 +12,7 @@ use Symfony\Contracts\HttpClient\ResponseInterface;
 readonly class TelegramClientService
 {
     public function __construct(
+        #[Target('telegram_client')]
         private readonly HttpClientInterface $telegramClient,
     ) {}
 
