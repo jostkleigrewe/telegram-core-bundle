@@ -11,10 +11,6 @@ services:
     autowire: true
 
   # services
-  Jostkleigrewe\TelegramCoreBundle\Service\TelegramCoreService:
-    public: true
-    autowire: true
-
   Jostkleigrewe\TelegramCoreBundle\Service\TelegramClientService:
     public: true
     autowire: true

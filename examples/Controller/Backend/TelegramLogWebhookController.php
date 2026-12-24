@@ -9,7 +9,7 @@ use Jostkleigrewe\TelegramCoreBundle\Form\TelegramLogWebhookType;
 use Jostkleigrewe\TelegramCoreBundle\Repository\TelegramLogWebhookRepository;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
-use Symfony\Component\Routing\Annotation\Route;
+use Symfony\Component\Routing\Attribute\Route;
 
 #[Route('/backend/telegram/log/webhook')]
 class TelegramLogWebhookController

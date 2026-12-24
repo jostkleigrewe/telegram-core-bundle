@@ -58,7 +58,6 @@ class JostkleigreweTelegramCoreBundle extends AbstractBundle
         $definition->rootNode()
             ->children()
                 ->scalarNode('apikey')
-                    ->defaultValue('bar')
                     ->isRequired()
                     ->info('Telegram API Key')
                 ->end()
